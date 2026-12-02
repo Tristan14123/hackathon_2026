@@ -18,8 +18,11 @@ Un *second* objectif est envisageable si le premier est atteint. Cet objectif, p
 une cartographie des secteurs les plus sensibles à l’érosion hydrique en Nouvelle-Aquitaine. Elle prendra en compte les différentes variables concernant le sol, l’occupation du sol, la topographie, le climat…
 
 Une cartographie des zones d’accumulation des ruissellements est également attendue pour localiser les secteurs à risque d’endommagement des infrastructures et écosystèmes. 
+<img width="926" height="653" alt="image" src="https://github.com/user-attachments/assets/7fb0e2c4-75dc-49ca-99e9-03bec929467d" />
 
 Une analyse prospective dans le cadre du changement climatique pourra être envisagée en utilisant les modèles d’évolution du climat futur.
+
+
 
 ## second livrable
 si le premier est atteint, correspond à un module de simulation des changements de pratiques sur le territoire (plantations, arrachage, imperméabilisation…) sur la sensibilité du territoire à l’érosion. Ce livrable pourrait être une aide aux gestionnaires des territoires pour élaborer leur plan de lutte contre l’érosion, en lien avec les décisions publiques (GEMAPI, PPRI, PAEC).
@@ -27,7 +30,7 @@ si le premier est atteint, correspond à un module de simulation des changements
 Ces travaux ont vocation à être reproductibles sur d’autres territoires. L’étude se concentre sur une zone restreinte dans le cadre de ce défi, tout en développant une méthodologie transférable à d’autres contextes en France. 
 
 
-<img width="926" height="653" alt="image" src="https://github.com/user-attachments/assets/7fb0e2c4-75dc-49ca-99e9-03bec929467d" />
+
 
 
 Sources :
