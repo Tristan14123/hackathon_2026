@@ -5,13 +5,13 @@
 ## Equipe B - Toulouse : 
 
 ### IDGEO
-Cloé BARATEAU
-Tristan VACHAUDEZ 
+Cloé BARATEAU -
+Tristan VACHAUDEZ -
 Chafii ABDI AHMED
 
 ### AGROPARISTECH
-Mahad AHMED-ABDALLAH
-Aude DUPIN
+Mahad AHMED-ABDALLAH -
+Aude DUPIN -
 Aziz NABINE
 
 
