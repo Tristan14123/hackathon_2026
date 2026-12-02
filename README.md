@@ -1,4 +1,21 @@
-# Sensibilité des sols à l’érosion hydrique et risques associés
+# Travail réalisé lors du Hackathon Geodatalab : 2e édition
+
+
+
+## Equipe B - Toulouse : 
+
+### IDGEO
+Cloé BARATEAU
+Tristan VACHAUDEZ 
+Chafii ABDI AHMED
+
+### AGROPARISTECH
+Mahad AHMED-ABDALLAH
+Aude DUPIN
+Aziz NABINE
+
+
+## Sensibilité des sols à l’érosion hydrique et risques associés
 
 *L'érosion hydrique des sols* est un phénomène irréversible, amplifié par l'intensification
 des épisodes pluvieux, par la disparition d’infrastructures agroécologiques (IAE) paysagères (haies, prairies permanentes, bandes enherbées, zones humides) et par l’imperméabilisation des sols. En Nouvelle-Aquitaine, l'arrachage des vignes, la suppression des IAE et l'artificialisation des sols sont autant de facteurs anthropiques qui accélèrent l’érosion hydrique des sols. Ces modifications augmentent en aval les risques d'inondations, d’atterrissement (accumulation) et de coulées de boues, notamment depuis les zones en pente. Ces phénomènes érosifs, de plus en plus fréquents, représentent un enjeu territorial fort car ils endommagent les infrastructures (habitations, voiries) et dégradent la qualité de l’eau ainsi que les écosystèmes aquatiques par envasement, augmentation de la turbidité et transfert de contaminants. 
