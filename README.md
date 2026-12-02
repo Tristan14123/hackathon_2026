@@ -42,7 +42,7 @@ Une analyse prospective dans le cadre du changement climatique pourra être envi
 
 
 ## second livrable
-si le premier est atteint, correspond à un module de simulation des changements de pratiques sur le territoire (plantations, arrachage, imperméabilisation…) sur la sensibilité du territoire à l’érosion. Ce livrable pourrait être une aide aux gestionnaires des territoires pour élaborer leur plan de lutte contre l’érosion, en lien avec les décisions publiques (GEMAPI, PPRI, PAEC).
+Si le premier est atteint, créer un module de simulation des changements de pratiques sur le territoire (plantations, arrachage, imperméabilisation…) sur la sensibilité du territoire à l’érosion. Ce livrable pourrait être une aide aux gestionnaires des territoires pour élaborer leur plan de lutte contre l’érosion, en lien avec les décisions publiques (GEMAPI, PPRI, PAEC).
 
 Ces travaux ont vocation à être reproductibles sur d’autres territoires. L’étude se concentre sur une zone restreinte dans le cadre de ce défi, tout en développant une méthodologie transférable à d’autres contextes en France. 
 
